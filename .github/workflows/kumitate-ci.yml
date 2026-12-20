@@ -1,0 +1,46 @@
+name: Kumitate CI
+
+# Build check for the Kumitate fork.
+#
+# Triggers:
+#   - push to main
+#   - pull requests (any target branch)
+#
+# There is no unit-test suite in this repository: Implem.TestAutomation is a
+# Selenium-based end-to-end harness that needs a live server and browsers,
+# so it is intentionally not run here. The pass condition is a successful
+# Release build of the application and the CodeDefiner, using the same
+# -p:SkipBuildTask=true switch as the Docker images (the frontend assets
+# are built by the Node stage of the Dockerfile, not by dotnet build).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore (Pleasanter)
+        run: dotnet restore Implem.Pleasanter/Implem.Pleasanter.csproj
+
+      - name: Build (Pleasanter)
+        run: dotnet build Implem.Pleasanter/Implem.Pleasanter.csproj -c Release --no-restore -p:SkipBuildTask=true
+
+      - name: Restore (CodeDefiner)
+        run: dotnet restore Implem.CodeDefiner/Implem.CodeDefiner.csproj
+
+      - name: Build (CodeDefiner)
+        run: dotnet build Implem.CodeDefiner/Implem.CodeDefiner.csproj -c Release --no-restore -p:SkipBuildTask=true

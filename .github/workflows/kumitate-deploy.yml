@@ -1,0 +1,50 @@
+name: Deploy Kumitate trial VM
+
+# Manual deployment of the trial VM (Oracle Cloud Always Free).
+#
+# This workflow is deliberately workflow_dispatch-only: it does nothing
+# until the trial VM exists and the following repository secrets are set.
+# Once they are set, running this workflow is the only remaining step --
+# it SSHes into the VM and runs update-vm.sh from the trial-cloud bundle.
+#
+# Required secrets (Settings -> Secrets and variables -> Actions):
+#   VM_HOST     Public IP address of the trial VM
+#   VM_USER     SSH user on the VM (e.g. ubuntu)
+#   VM_SSH_KEY  Private key matching kumitate-trial-vm.key.pub on the VM
+# Optional variable:
+#   VM_DEPLOY_DIR  Directory on the VM that holds compose.yaml / update-vm.sh
+#                  (default: ~/kumitate-trial)
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: 'Image tag to deploy (empty = latest, or sha-<short sha> to pin/roll back)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update the trial VM over SSH
+        env:
+          VM_HOST: ${{ secrets.VM_HOST }}
+          VM_USER: ${{ secrets.VM_USER }}
+          VM_SSH_KEY: ${{ secrets.VM_SSH_KEY }}
+          VM_DEPLOY_DIR: ${{ vars.VM_DEPLOY_DIR }}
+          IMAGE_TAG: ${{ inputs.image_tag }}
+        run: |
+          if [ -z "${VM_HOST}" ] || [ -z "${VM_USER}" ] || [ -z "${VM_SSH_KEY}" ]; then
+            echo "::error::VM_HOST / VM_USER / VM_SSH_KEY secrets are not set. Create the trial VM first, then register the secrets."
+            exit 1
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "${VM_SSH_KEY}" > ~/.ssh/vm_key
+          chmod 600 ~/.ssh/vm_key
+          DEPLOY_DIR="${VM_DEPLOY_DIR:-$HOME/kumitate-trial}"
+          ssh -i ~/.ssh/vm_key -o StrictHostKeyChecking=accept-new "${VM_USER}@${VM_HOST}" \
+            "cd '${DEPLOY_DIR}' && ./update-vm.sh ${IMAGE_TAG}"
