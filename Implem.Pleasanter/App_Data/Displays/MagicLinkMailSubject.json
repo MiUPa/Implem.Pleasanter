@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkMailSubject",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Your sign-in link"
+        },
+        {
+            "Language": "zh",
+            "Body": "您的登录链接"
+        },
+        {
+            "Language": "ja",
+            "Body": "ログイン用リンクのお知らせ"
+        },
+        {
+            "Language": "de",
+            "Body": "Ihr Anmeldelink"
+        },
+        {
+            "Language": "ko",
+            "Body": "로그인 링크 안내"
+        },
+        {
+            "Language": "es",
+            "Body": "Su enlace de inicio de sesión"
+        },
+        {
+            "Language": "vn",
+            "Body": "Liên kết đăng nhập của bạn"
+        }
+    ]
+}

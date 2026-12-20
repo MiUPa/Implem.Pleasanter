@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkMailBody",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Sign in using the following link. \nSign-in link: [MagicLinkUrl]\nThis link expires in [ExpirationMinutes] minutes and can be used only once.\nIf you did not request this email, please ignore it.\nThank you for using Pleasanter."
+        },
+        {
+            "Language": "zh",
+            "Body": "请使用以下链接登录。\n登录链接：[MagicLinkUrl]\n此链接将在 [ExpirationMinutes] 分钟后过期，且只能使用一次。\n如果您没有请求此电子邮件，请忽略它。\n感谢您使用Pleasanter。"
+        },
+        {
+            "Language": "ja",
+            "Body": "次のリンクからログインしてください。\nログイン用リンク: [MagicLinkUrl]\nこのリンクの有効期限は [ExpirationMinutes] 分で、使えるのは1回だけです。\n心当たりがない場合は、このメールを無視してください。\nPleasanterのご利用ありがとうございます。"
+        },
+        {
+            "Language": "de",
+            "Body": "Melden Sie sich über den folgenden Link an. \nAnmeldelink: [MagicLinkUrl]\nDieser Link läuft in [ExpirationMinutes] Minuten ab und kann nur einmal verwendet werden.\nWenn Sie diese E-Mail nicht angefordert haben, ignorieren Sie sie bitte.\nDanke, dass Sie Pleasanter verwenden."
+        },
+        {
+            "Language": "ko",
+            "Body": "다음 링크를 사용하여 로그인하세요.\n로그인 링크: [MagicLinkUrl]\n이 링크는 [ExpirationMinutes]분 후에 만료되며 한 번만 사용할 수 있습니다.\n이 이메일을 요청하지 않았다면 무시하세요.\nPleasanter를 이용해 주셔서 감사합니다."
+        },
+        {
+            "Language": "es",
+            "Body": "Inicie sesión usando el siguiente enlace. \nEnlace de inicio de sesión: [MagicLinkUrl]\nEste enlace vence en [ExpirationMinutes] minutos y solo se puede usar una vez.\nSi no solicitó este correo electrónico, ignórelo.\nGracias por usar Pleasanter."
+        },
+        {
+            "Language": "vn",
+            "Body": "Đăng nhập bằng liên kết sau.\nLiên kết đăng nhập: [MagicLinkUrl]\nLiên kết này hết hạn sau [ExpirationMinutes] phút và chỉ có thể sử dụng một lần.\nNếu bạn không yêu cầu email này, vui lòng bỏ qua.\nCảm ơn bạn đã sử dụng Pleasanter."
+        }
+    ]
+}

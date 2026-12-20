@@ -1,0 +1,19 @@
+﻿{
+    "ColumnName": "UserId",
+    "History": "102",
+    "Id": "MagicLinkTokens_UserId",
+    "Label": "マジックリンク",
+    "LabelText": "ユーザID",
+    "LabelText_de": "Benutzer-ID",
+    "LabelText_en": "User ID",
+    "LabelText_es": "ID de usuario",
+    "LabelText_ko": "사용자 ID",
+    "LabelText_vn": "ID người dùng",
+    "LabelText_zh": "用户ID",
+    "ModelName": "MagicLinkToken",
+    "No": "102",
+    "NotLookup": "1",
+    "Nullable": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeName": "int"
+}

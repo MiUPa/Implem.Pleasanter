@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkSend",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Send sign-in link"
+        },
+        {
+            "Language": "zh",
+            "Body": "发送登录链接"
+        },
+        {
+            "Language": "ja",
+            "Body": "ログインリンクを送信"
+        },
+        {
+            "Language": "de",
+            "Body": "Anmeldelink senden"
+        },
+        {
+            "Language": "ko",
+            "Body": "로그인 링크 보내기"
+        },
+        {
+            "Language": "es",
+            "Body": "Enviar enlace de inicio de sesión"
+        },
+        {
+            "Language": "vn",
+            "Body": "Gửi liên kết đăng nhập"
+        }
+    ]
+}

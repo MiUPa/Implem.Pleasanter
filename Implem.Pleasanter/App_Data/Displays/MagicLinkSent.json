@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkSent",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "If this email address can be used to sign in, a sign-in link has been sent. Please check your inbox."
+        },
+        {
+            "Language": "zh",
+            "Body": "如果此电子邮箱地址可用于登录，我们已发送登录链接。请查看您的收件箱。"
+        },
+        {
+            "Language": "ja",
+            "Body": "このメールアドレスでログインできる場合、ログイン用リンクを送信しました。受信ボックスをご確認ください。"
+        },
+        {
+            "Language": "de",
+            "Body": "Falls diese E-Mail-Adresse für die Anmeldung verwendet werden kann, wurde ein Anmeldelink gesendet. Bitte prüfen Sie Ihren Posteingang."
+        },
+        {
+            "Language": "ko",
+            "Body": "이 이메일 주소로 로그인할 수 있는 경우 로그인 링크를 보냈습니다. 받은편지함을 확인하세요."
+        },
+        {
+            "Language": "es",
+            "Body": "Si esta dirección de correo electrónico se puede usar para iniciar sesión, se ha enviado un enlace de inicio de sesión. Revise su bandeja de entrada."
+        },
+        {
+            "Language": "vn",
+            "Body": "Nếu địa chỉ email này có thể dùng để đăng nhập, liên kết đăng nhập đã được gửi. Vui lòng kiểm tra hộp thư đến."
+        }
+    ]
+}

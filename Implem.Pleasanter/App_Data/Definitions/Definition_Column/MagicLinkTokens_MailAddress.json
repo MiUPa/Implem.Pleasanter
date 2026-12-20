@@ -1,0 +1,20 @@
+﻿{
+    "ColumnName": "MailAddress",
+    "History": "2",
+    "Id": "MagicLinkTokens_MailAddress",
+    "Label": "マジックリンク",
+    "LabelText": "メールアドレス",
+    "LabelText_de": "E-Mail-Adresse",
+    "LabelText_en": "Email address",
+    "LabelText_es": "Dirección de correo electrónico",
+    "LabelText_ko": "이메일 주소",
+    "LabelText_vn": "Địa chỉ email",
+    "LabelText_zh": "电子邮箱地址",
+    "MaxLength": "256",
+    "ModelName": "MagicLinkToken",
+    "No": "2",
+    "NotLookup": "1",
+    "Required": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeName": "nvarchar"
+}

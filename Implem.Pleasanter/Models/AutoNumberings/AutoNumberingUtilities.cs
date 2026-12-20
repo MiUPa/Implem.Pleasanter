@@ -136,6 +136,8 @@ namespace Implem.Pleasanter.Models
                     return "None";
                 case Column.AutoNumberingResetTypes.Year:
                     return $"{now.Year}";
+                case Column.AutoNumberingResetTypes.FiscalYear:
+                    return $"FY{(now.Month >= 4 ? now.Year : now.Year - 1)}";
                 case Column.AutoNumberingResetTypes.Month:
                     return $"{now.Year}/{now.Month}";
                 case Column.AutoNumberingResetTypes.Day:

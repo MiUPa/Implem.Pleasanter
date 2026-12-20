@@ -5629,6 +5629,16 @@ namespace Implem.Pleasanter.Libraries.Responses
                 data: data);
         }
 
+        public static string FiscalYear(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "FiscalYear",
+                data: data);
+        }
+
         public static string Floor(
             Context context,
             params string[] data)
@@ -7996,6 +8006,106 @@ namespace Implem.Pleasanter.Libraries.Responses
             return Get(
                 context: context,
                 id: "Logout",
+                data: data);
+        }
+
+        public static string MagicLink(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLink",
+                data: data);
+        }
+
+        public static string MagicLinkConfirmGuide(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkConfirmGuide",
+                data: data);
+        }
+
+        public static string MagicLinkGuide(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkGuide",
+                data: data);
+        }
+
+        public static string MagicLinkInvalid(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkInvalid",
+                data: data);
+        }
+
+        public static string MagicLinkMailBody(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkMailBody",
+                data: data);
+        }
+
+        public static string MagicLinkMailSubject(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkMailSubject",
+                data: data);
+        }
+
+        public static string MagicLinkSend(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkSend",
+                data: data);
+        }
+
+        public static string MagicLinkSent(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkSent",
+                data: data);
+        }
+
+        public static string MagicLinkUseMail(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkUseMail",
+                data: data);
+        }
+
+        public static string MagicLinkUsePassword(
+            Context context,
+            params string[] data)
+        {
+            return Get(
+                context: context,
+                id: "MagicLinkUsePassword",
                 data: data);
         }
 

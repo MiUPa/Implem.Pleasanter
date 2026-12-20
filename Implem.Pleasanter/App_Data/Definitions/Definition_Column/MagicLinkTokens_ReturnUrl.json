@@ -1,0 +1,20 @@
+﻿{
+    "ColumnName": "ReturnUrl",
+    "History": "103",
+    "Id": "MagicLinkTokens_ReturnUrl",
+    "Label": "マジックリンク",
+    "LabelText": "リターンURL",
+    "LabelText_de": "Rückgabe-URL",
+    "LabelText_en": "Return URL",
+    "LabelText_es": "URL de retorno",
+    "LabelText_ko": "반환 URL",
+    "LabelText_vn": "URL trả về",
+    "LabelText_zh": "返回URL",
+    "MaxLength": "-1",
+    "ModelName": "MagicLinkToken",
+    "No": "103",
+    "NotLookup": "1",
+    "Nullable": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeName": "nvarchar"
+}

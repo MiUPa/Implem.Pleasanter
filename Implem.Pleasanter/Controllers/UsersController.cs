@@ -474,6 +474,68 @@ namespace Implem.Pleasanter.Controllers
         /// Fixed:
         /// </summary>
         [AllowAnonymous]
+        [HttpPost]
+        [EnableRateLimiting("AnonymousIp")]
+        public string RequestMagicLink(string returnUrl)
+        {
+            var context = new Context();
+            var log = new SysLogModel(context: context);
+            var json = MagicLinkUtilities.Request(
+                context: context,
+                returnUrl: Url.IsLocalUrl(returnUrl)
+                    ? returnUrl
+                    : string.Empty);
+            log.Finish(
+                context: context,
+                responseSize: json.Length);
+            return json;
+        }
+
+        /// <summary>
+        /// Fixed:
+        /// </summary>
+        [AllowAnonymous]
+        [HttpGet]
+        [EnableRateLimiting("AnonymousIp")]
+        public ActionResult MagicLinkLogin(string token)
+        {
+            var context = new Context();
+            var log = new SysLogModel(context: context);
+            Response.Headers["Cache-Control"] = "no-store";
+            Response.Headers["Referrer-Policy"] = "no-referrer";
+            var html = MagicLinkUtilities.HtmlConfirm(
+                context: context,
+                token: token)
+                ?? UserUtilities.HtmlLogin(
+                    context: context,
+                    returnUrl: string.Empty,
+                    message: Displays.MagicLinkInvalid(context: context));
+            ViewBag.HtmlBody = html;
+            log.Finish(context: context, responseSize: html.Length);
+            return View("Login");
+        }
+
+        /// <summary>
+        /// Fixed:
+        /// </summary>
+        [AllowAnonymous]
+        [HttpPost]
+        [EnableRateLimiting("AnonymousIp")]
+        public string MagicLinkLogin()
+        {
+            var context = new Context();
+            var log = new SysLogModel(context: context);
+            var json = MagicLinkUtilities.Authenticate(context: context);
+            log.Finish(
+                context: context,
+                responseSize: json.Length);
+            return json;
+        }
+
+        /// <summary>
+        /// Fixed:
+        /// </summary>
+        [AllowAnonymous]
         [HttpGet]
         public ActionResult Logout(string returnUrl)
         {

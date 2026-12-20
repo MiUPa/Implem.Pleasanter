@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkUseMail",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Log in with an email link"
+        },
+        {
+            "Language": "zh",
+            "Body": "使用电子邮件链接登录"
+        },
+        {
+            "Language": "ja",
+            "Body": "メールリンクでログイン"
+        },
+        {
+            "Language": "de",
+            "Body": "Mit E-Mail-Link anmelden"
+        },
+        {
+            "Language": "ko",
+            "Body": "이메일 링크로 로그인"
+        },
+        {
+            "Language": "es",
+            "Body": "Iniciar sesión con un enlace por correo electrónico"
+        },
+        {
+            "Language": "vn",
+            "Body": "Đăng nhập bằng liên kết email"
+        }
+    ]
+}

@@ -59,6 +59,7 @@ namespace Implem.Pleasanter.Libraries.Settings
         {
             None = 0,
             Year = 10,
+            FiscalYear = 15,
             Month = 20,
             Day = 30,
             String = 90

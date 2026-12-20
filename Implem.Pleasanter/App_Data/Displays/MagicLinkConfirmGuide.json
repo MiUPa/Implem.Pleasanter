@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkConfirmGuide",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Click the button below to sign in."
+        },
+        {
+            "Language": "zh",
+            "Body": "单击下面的按钮登录。"
+        },
+        {
+            "Language": "ja",
+            "Body": "ログインするには、下のボタンを押してください。"
+        },
+        {
+            "Language": "de",
+            "Body": "Klicken Sie auf die Schaltfläche unten, um sich anzumelden."
+        },
+        {
+            "Language": "ko",
+            "Body": "로그인하려면 아래 버튼을 클릭하세요."
+        },
+        {
+            "Language": "es",
+            "Body": "Haga clic en el botón siguiente para iniciar sesión."
+        },
+        {
+            "Language": "vn",
+            "Body": "Nhấp vào nút bên dưới để đăng nhập."
+        }
+    ]
+}

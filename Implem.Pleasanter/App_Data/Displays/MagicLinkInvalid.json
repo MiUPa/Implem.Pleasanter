@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkInvalid",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "This sign-in link is invalid or has expired. Please request a new one."
+        },
+        {
+            "Language": "zh",
+            "Body": "此登录链接无效或已过期。请重新申请。"
+        },
+        {
+            "Language": "ja",
+            "Body": "このログイン用リンクは無効か、期限が切れています。もう一度リンクを送信してください。"
+        },
+        {
+            "Language": "de",
+            "Body": "Dieser Anmeldelink ist ungültig oder abgelaufen. Bitte fordern Sie einen neuen an."
+        },
+        {
+            "Language": "ko",
+            "Body": "이 로그인 링크는 유효하지 않거나 만료되었습니다. 새 링크를 요청하세요."
+        },
+        {
+            "Language": "es",
+            "Body": "Este enlace de inicio de sesión no es válido o ha vencido. Solicite uno nuevo."
+        },
+        {
+            "Language": "vn",
+            "Body": "Liên kết đăng nhập này không hợp lệ hoặc đã hết hạn. Vui lòng yêu cầu liên kết mới."
+        }
+    ]
+}

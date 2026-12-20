@@ -2433,6 +2433,7 @@ namespace Implem.Pleasanter.Libraries.SiteManagement
                         dst.AutoNumberingResetType = column.AutoNumberingResetType switch
                         {
                             Implem.Pleasanter.Libraries.Settings.Column.AutoNumberingResetTypes.Year => Displays.Year(context: context),
+                            Implem.Pleasanter.Libraries.Settings.Column.AutoNumberingResetTypes.FiscalYear => Displays.FiscalYear(context: context),
                             Implem.Pleasanter.Libraries.Settings.Column.AutoNumberingResetTypes.Month => Displays.Month(context: context),
                             Implem.Pleasanter.Libraries.Settings.Column.AutoNumberingResetTypes.Day => Displays.Day(context: context),
                             Implem.Pleasanter.Libraries.Settings.Column.AutoNumberingResetTypes.String => Displays.String(context: context),
@@ -3767,6 +3768,7 @@ namespace Implem.Pleasanter.Libraries.SiteManagement
                         dst.AutoNumberingResetType = process.AutoNumbering?.ResetType switch
                         {
                             Settings.Column.AutoNumberingResetTypes.Year => Displays.Year(context: context),
+                            Settings.Column.AutoNumberingResetTypes.FiscalYear => Displays.FiscalYear(context: context),
                             Settings.Column.AutoNumberingResetTypes.Month => Displays.Month(context: context),
                             Settings.Column.AutoNumberingResetTypes.Day => Displays.Day(context: context),
                             Settings.Column.AutoNumberingResetTypes.String => Displays.String(context: context),

@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLink",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Log in with a magic link"
+        },
+        {
+            "Language": "zh",
+            "Body": "使用魔术链接登录"
+        },
+        {
+            "Language": "ja",
+            "Body": "マジックリンクでログイン"
+        },
+        {
+            "Language": "de",
+            "Body": "Mit Magic Link anmelden"
+        },
+        {
+            "Language": "ko",
+            "Body": "매직 링크로 로그인"
+        },
+        {
+            "Language": "es",
+            "Body": "Iniciar sesión con un enlace mágico"
+        },
+        {
+            "Language": "vn",
+            "Body": "Đăng nhập bằng liên kết ma thuật"
+        }
+    ]
+}

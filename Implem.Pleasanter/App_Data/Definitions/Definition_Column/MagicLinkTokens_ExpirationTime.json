@@ -1,0 +1,21 @@
+﻿{
+    "ColumnName": "ExpirationTime",
+    "History": "3",
+    "Id": "MagicLinkTokens_ExpirationTime",
+    "Label": "マジックリンク",
+    "LabelText": "有効期限",
+    "LabelText_de": "Ablaufzeit",
+    "LabelText_en": "Expiration time",
+    "LabelText_es": "Hora de vencimiento",
+    "LabelText_ko": "만료 시간",
+    "LabelText_vn": "Thời gian hết hạn",
+    "LabelText_zh": "到期时间",
+    "ModelName": "MagicLinkToken",
+    "No": "3",
+    "NotLookup": "1",
+    "RecordingData": ".Value",
+    "Required": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeCs": "Time",
+    "TypeName": "datetime"
+}

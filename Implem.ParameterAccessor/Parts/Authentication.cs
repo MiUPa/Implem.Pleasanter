@@ -9,6 +9,7 @@ namespace Implem.ParameterAccessor.Parts
         public string ExtensionUrl;
         public bool RejectUnregisteredUser;
         public Passkey PasskeyParameters;
+        public MagicLink MagicLinkParameters;
         public List<Ldap> LdapParameters;
         public Saml SamlParameters;
         public TrustedProxy TrustedProxyParameters;

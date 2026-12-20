@@ -1,0 +1,33 @@
+{
+    "Id": "FiscalYear",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Fiscal Year"
+        },
+        {
+            "Language": "zh",
+            "Body": "会计年度"
+        },
+        {
+            "Language": "ja",
+            "Body": "年度"
+        },
+        {
+            "Language": "de",
+            "Body": "Geschäftsjahr"
+        },
+        {
+            "Language": "ko",
+            "Body": "회계연도"
+        },
+        {
+            "Language": "es",
+            "Body": "Año fiscal"
+        },
+        {
+            "Language": "vn",
+            "Body": "Năm tài chính"
+        }
+    ]
+}

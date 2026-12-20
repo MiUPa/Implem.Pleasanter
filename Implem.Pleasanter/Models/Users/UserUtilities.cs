@@ -4750,6 +4750,8 @@ namespace Implem.Pleasanter.Models
         {
             var hb = new HtmlBuilder();
             var ss = SiteSettingsUtilities.UsersSiteSettings(context: context);
+            var magicLink = MagicLinkUtilities.Available();
+            var magicLinkDefault = MagicLinkUtilities.DefaultEnabled();
             return hb.Template(
                 context: context,
                 ss: ss,
@@ -4772,7 +4774,9 @@ namespace Implem.Pleasanter.Models
                                     "users",
                                     "_action_?ReturnUrl=" + System.Web.HttpUtility.UrlEncode(returnUrl)
                                 }))
-                            .DataEnter("#Login"),
+                            .DataEnter(magicLinkDefault
+                                ? "#RequestMagicLink"
+                                : "#Login"),
                         action: () => hb
                             .Div(
                                 id: "LoginLogo",
@@ -4793,6 +4797,10 @@ namespace Implem.Pleasanter.Models
                                                 id: "LoginGuideTop")))
                                         .Div(
                                             id: "login-fields-body",
+                                            attributes: magicLinkDefault
+                                                ? new HtmlAttributes().Add(
+                                                    "style", "display:none")
+                                                : null,
                                             action: () => hb
                                                 .Field(
                                                     context: context,
@@ -4801,7 +4809,9 @@ namespace Implem.Pleasanter.Models
                                                         context: context,
                                                         columnName: "LoginId"),
                                                     fieldCss: "field-wide",
-                                                    controlCss: " always-send focus")
+                                                    controlCss: magicLinkDefault
+                                                        ? " always-send"
+                                                        : " always-send focus")
                                                 .Field(
                                                     context: context,
                                                     ss: ss,
@@ -4819,7 +4829,13 @@ namespace Implem.Pleasanter.Models
                                                     column: ss.GetColumn(
                                                         context: context,
                                                         columnName: "RememberMe")))
-                                        .Div(id: "LoginCommands", action: () => hb
+                                        .Div(
+                                            id: "LoginCommands",
+                                            attributes: magicLinkDefault
+                                                ? new HtmlAttributes().Add(
+                                                    "style", "display:none")
+                                                : null,
+                                            action: () => hb
                                             .Button(
                                                 controlId: "Login",
                                                 controlCss: "button-icon button-right-justified validate button-positive",
@@ -4829,6 +4845,73 @@ namespace Implem.Pleasanter.Models
                                                 action: "Authenticate",
                                                 method: "post",
                                                 type: "submit"))
+                                        .Div(
+                                            id: "MagicLinkFields",
+                                            attributes: magicLink && !magicLinkDefault
+                                                ? new HtmlAttributes().Add(
+                                                    "style", "display:none")
+                                                : null,
+                                            action: () => hb
+                                                .P(action: () => hb
+                                                    .Text(text: Displays
+                                                        .MagicLinkGuide(
+                                                            context: context)))
+                                                .FieldTextBox(
+                                                    textType: HtmlTypes.TextTypes.Normal,
+                                                    controlId: "MagicLinkMailAddress",
+                                                    controlCss: magicLinkDefault
+                                                        ? " focus always-send"
+                                                        : " always-send",
+                                                    labelText: Displays.MailAddress(
+                                                        context: context),
+                                                    alwaysSend: true,
+                                                    validateEmail: true)
+                                                .Div(
+                                                    css: "command-center",
+                                                    action: () => hb
+                                                        .Button(
+                                                            controlId: "RequestMagicLink",
+                                                            controlCss: "button-icon button-right-justified button-positive",
+                                                            text: Displays.MagicLinkSend(
+                                                                context: context),
+                                                            onClick: "$p.send($(this));",
+                                                            icon: "ui-icon-mail-closed",
+                                                            action: "RequestMagicLink",
+                                                            method: "post",
+                                                            type: "submit")),
+                                            _using: magicLink)
+                                        .Div(
+                                            id: "MagicLinkUseMail",
+                                            css: "command-center",
+                                            attributes: magicLinkDefault
+                                                ? new HtmlAttributes().Add(
+                                                    "style", "display:none")
+                                                : null,
+                                            action: () => hb
+                                                .A(
+                                                    href: "#",
+                                                    attributes: new HtmlAttributes().Add(
+                                                        "onclick",
+                                                        "$('#login-fields-body,#LoginCommands,#MagicLinkUseMail').hide();$('#MagicLinkFields,#MagicLinkUsePassword').show();$('#MagicLinkMailAddress').focus();return false;"),
+                                                    text: Displays.MagicLinkUseMail(
+                                                        context: context)),
+                                            _using: magicLink)
+                                        .Div(
+                                            id: "MagicLinkUsePassword",
+                                            css: "command-center",
+                                            attributes: magicLink && !magicLinkDefault
+                                                ? new HtmlAttributes().Add(
+                                                    "style", "display:none")
+                                                : null,
+                                            action: () => hb
+                                                .A(
+                                                    href: "#",
+                                                    attributes: new HtmlAttributes().Add(
+                                                        "onclick",
+                                                        "$('#MagicLinkFields,#MagicLinkUsePassword').hide();$('#login-fields-body,#LoginCommands,#MagicLinkUseMail').show();$('#Users_LoginId').focus();return false;"),
+                                                    text: Displays.MagicLinkUsePassword(
+                                                        context: context)),
+                                            _using: magicLink)
                                         .Div(id: "PasskeyLoginDiv",
                                             css: " command-center",
                                             action: () => hb

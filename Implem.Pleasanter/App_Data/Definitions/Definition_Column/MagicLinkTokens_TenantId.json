@@ -1,0 +1,19 @@
+﻿{
+    "ColumnName": "TenantId",
+    "History": "101",
+    "Id": "MagicLinkTokens_TenantId",
+    "Label": "マジックリンク",
+    "LabelText": "テナントID",
+    "LabelText_de": "Mandanten-ID",
+    "LabelText_en": "Tenant ID",
+    "LabelText_es": "ID del inquilino",
+    "LabelText_ko": "테넌트 ID",
+    "LabelText_vn": "ID Người thuê",
+    "LabelText_zh": "租户ID",
+    "ModelName": "MagicLinkToken",
+    "No": "101",
+    "NotLookup": "1",
+    "Nullable": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeName": "int"
+}

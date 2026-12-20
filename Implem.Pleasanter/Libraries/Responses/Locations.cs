@@ -259,6 +259,18 @@ namespace Implem.Pleasanter.Libraries.Responses
                         parts: path));
         }
 
+        public static string MagicLinkUri(Context context, string token)
+        {
+            var path = "/users/MagicLinkLogin?token=" + token;
+            return Parameters.Service.AbsoluteUri != null
+                ? Parameters.Service.AbsoluteUri + path
+                : context.AbsoluteUri.Replace(
+                    context.AbsolutePath,
+                    Get(
+                        context: context,
+                        parts: path));
+        }
+
         public static string RegistrationEditUri(Context context, string id)
         {
             var path = "/Registrations/" + id + "/edit";

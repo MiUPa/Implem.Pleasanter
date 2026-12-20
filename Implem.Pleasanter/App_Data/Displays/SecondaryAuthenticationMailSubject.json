@@ -3,31 +3,31 @@
     "Type": 110,
     "Languages": [
         {
-            "Body": "Pleasanter authentication code"
+            "Body": "クミタテ（Kumitate） authentication code"
         },
         {
             "Language": "zh",
-            "Body": "Pleasanter验证码"
+            "Body": "クミタテ（Kumitate）验证码"
         },
         {
             "Language": "ja",
-            "Body": "Pleasanterの確認コード"
+            "Body": "クミタテ（Kumitate）の確認コード"
         },
         {
             "Language": "de",
-            "Body": "Pleasanter-Authentifizierungscode"
+            "Body": "クミタテ（Kumitate）-Authentifizierungscode"
         },
         {
             "Language": "ko",
-            "Body": "Pleasanter인증 코드"
+            "Body": "クミタテ（Kumitate）인증 코드"
         },
         {
             "Language": "es",
-            "Body": "Código de autenticación de Pleasanter"
+            "Body": "Código de autenticación de クミタテ（Kumitate）"
         },
         {
             "Language": "vn",
-            "Body": "Mã xác thực Pleasanter"
+            "Body": "Mã xác thực クミタテ（Kumitate）"
         }
     ]
 }

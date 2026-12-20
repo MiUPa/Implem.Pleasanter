@@ -1,0 +1,22 @@
+﻿{
+    "ColumnName": "TokenHash",
+    "Hash": "1",
+    "History": "1",
+    "Id": "MagicLinkTokens_TokenHash",
+    "Label": "マジックリンク",
+    "LabelText": "トークンハッシュ",
+    "LabelText_de": "Token-Hash",
+    "LabelText_en": "Token hash",
+    "LabelText_es": "Hash del token",
+    "LabelText_ko": "토큰 해시",
+    "LabelText_vn": "Băm mã thông báo",
+    "LabelText_zh": "令牌哈希",
+    "MaxLength": "128",
+    "ModelName": "MagicLinkToken",
+    "No": "1",
+    "NotLookup": "1",
+    "Pk": "1",
+    "Required": "1",
+    "TableName": "MagicLinkTokens",
+    "TypeName": "nvarchar"
+}

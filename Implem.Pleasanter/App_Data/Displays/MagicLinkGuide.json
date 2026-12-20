@@ -1,0 +1,33 @@
+﻿{
+    "Id": "MagicLinkGuide",
+    "Type": 110,
+    "Languages": [
+        {
+            "Body": "Enter your email address and we will send you a sign-in link."
+        },
+        {
+            "Language": "zh",
+            "Body": "输入您的电子邮箱地址，我们将向您发送登录链接。"
+        },
+        {
+            "Language": "ja",
+            "Body": "メールアドレスを入力すると、ログイン用リンクをお送りします。"
+        },
+        {
+            "Language": "de",
+            "Body": "Geben Sie Ihre E-Mail-Adresse ein. Wir senden Ihnen einen Anmeldelink."
+        },
+        {
+            "Language": "ko",
+            "Body": "이메일 주소를 입력하면 로그인 링크를 보내드립니다."
+        },
+        {
+            "Language": "es",
+            "Body": "Ingrese su dirección de correo electrónico y le enviaremos un enlace de inicio de sesión."
+        },
+        {
+            "Language": "vn",
+            "Body": "Nhập địa chỉ email của bạn và chúng tôi sẽ gửi liên kết đăng nhập."
+        }
+    ]
+}

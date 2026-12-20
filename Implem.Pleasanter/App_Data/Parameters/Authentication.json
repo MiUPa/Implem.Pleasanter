@@ -11,6 +11,13 @@
         "Origins": [ "https://localhost:44331" ],
         "UserVerificationRequirement": "Preferred"
     },
+    "MagicLinkParameters": {
+        "Enabled": false,
+        "Default": false,
+        "AutoCreateUser": false,
+        "TokenExpirationMinutes": 15,
+        "ResendIntervalSeconds": 60
+    },
     "LdapParameters": [
         {
             "LdapSearchRoot": null,
